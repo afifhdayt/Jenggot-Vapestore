@@ -752,3 +752,259 @@ audio {
 .form-feedback.success {
   color: #166534;
 }
+
+
+/* P12 - Perapian Form Kontak */
+
+/* Tampilan pilihan radio dan checkbox */
+.field input[type="radio"],
+.field input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.5rem;
+  accent-color: var(--color-primary);
+}
+
+/* Jarak pilihan topik */
+#topik-field label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+}
+
+/* Tampilan fieldset topik */
+#topik-field {
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+/* Tampilan preview */
+#preview-form {
+  min-height: 4rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* Fokus pada input */
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  border-color: var(--color-focus);
+}
+
+/* Jarak pesan error */
+.field-error {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+}
+
+
+/* Desain Form Konsultasi */
+
+.contact-page {
+  background: #fffaf2;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+
+.contact-page h1 {
+  color: #29231f;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 44rem;
+  margin: 1rem auto;
+  padding: 1.25rem;
+  background: #ffffff;
+  border: 1px solid #e5cdbb;
+  border-radius: 1rem;
+  box-shadow: none;
+}
+
+.contact-form .field {
+  margin-bottom: 1.5rem;
+}
+
+.contact-form .field label,
+.contact-form legend {
+  color: #29231f;
+  font-weight: 800;
+}
+
+.contact-form input:not([type="radio"]):not([type="checkbox"]),
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem;
+  border: 1px solid #dfc6b3;
+  border-radius: 0.65rem;
+  background: #ffffff;
+  font: inherit;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+}
+
+#form-feedback {
+  max-width: 44rem;
+  margin: 1rem auto;
+  padding: 0.85rem 1rem;
+  color: #633d13;
+  background: #fff1c2;
+  border-radius: 0.9rem;
+}
+
+#form-feedback.success {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 0.65rem;
+}
+
+.preview-section {
+  max-width: 44rem;
+  margin: 1.5rem auto;
+  padding: 1.25rem;
+  background: #ffffff;
+  border: 1px solid #e5cdbb;
+  border-radius: 1rem;
+}
+
+.preview-section h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .contact-page {
+    padding: 1rem;
+  }
+}
+
+
+/* P12 - Penyempurnaan tampilan halaman kontak */
+
+.contact-page {
+  width: min(100% - 2rem, 60rem);
+  margin: 1.5rem auto;
+  padding: 2rem;
+  background: #fffaf2;
+  border-radius: 1rem;
+}
+
+/* Judul halaman */
+.contact-page h1 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #29231f;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+/* Pesan informasi */
+#form-feedback {
+  width: 100%;
+  max-width: none;
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  background: #fff1c2;
+  color: #633d13;
+  border-radius: 0.8rem;
+}
+
+/* Formulir */
+.contact-form {
+  width: 100%;
+  max-width: none;
+  margin: 1.25rem 0;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e5cdbb;
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px rgb(80 50 30 / 6%);
+}
+
+/* Jarak setiap kolom */
+.contact-form .field {
+  margin-bottom: 1.1rem;
+}
+
+/* Label */
+.contact-form .field label,
+.contact-form legend {
+  color: #29231f;
+  font-weight: 700;
+}
+
+/* Input, select, dan textarea */
+.contact-form input:not([type="radio"]):not([type="checkbox"]),
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 0.4rem;
+  padding: 0.8rem;
+  font: inherit;
+  border: 1px solid #dfc6b3;
+  border-radius: 0.65rem;
+  background: #ffffff;
+}
+
+/* Area pesan */
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Pilihan radio dan checkbox */
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+  accent-color: #d63384;
+}
+
+/* Tombol */
+.contact-form button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 0.5rem;
+  border-radius: 0.65rem;
+}
+
+/* Preview */
+.preview-section {
+  width: 100%;
+  max-width: none;
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e5cdbb;
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px rgb(80 50 30 / 6%);
+}
+
+.preview-section h2 {
+  margin-top: 0;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+  .contact-page {
+    width: 100%;
+    margin: 0;
+    padding: 1rem;
+    border-radius: 0;
+  }
+
+  .contact-form,
+  .preview-section {
+    padding: 1rem;
+  }
+}
