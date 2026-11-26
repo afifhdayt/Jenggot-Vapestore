@@ -1,0 +1,107 @@
+
+[
+  {
+    "id": 1,
+    "nama": "Oxva Xlim Go 2",
+    "kategori": "Oxva",
+    "harga": 204000,
+    "stok": 3,
+    "unggulan": false
+  },
+  {
+    "id": 2,
+    "nama": "Oxva Xlim Pro 3",
+    "kategori": "Oxva",
+    "harga": 300000,
+    "stok": 0,
+    "unggulan": false
+  },
+  {
+    "id": 3,
+    "nama": "Oxva Artio Pod Kit",
+    "kategori": "Oxva",
+    "harga": 250000,
+    "stok": 1,
+    "unggulan": false
+  },
+  {
+    "id": 4,
+    "nama": "Vaporesso XROS 5 Nano",
+    "kategori": "Vaporesso",
+    "harga": 299000,
+    "stok": 4,
+    "unggulan": false
+  },
+  {
+    "id": 5,
+    "nama": "Vaporesso XROS Pro 2",
+    "kategori": "Vaporesso",
+    "harga": 350000,
+    "stok": 2,
+    "unggulan": false
+  },
+  {
+    "id": 6,
+    "nama": "Foom Ice Strawberry",
+    "kategori": "Foom",
+    "harga": 100000,
+    "stok": 0,
+    "unggulan": true
+  },
+  {
+    "id": 7,
+    "nama": "Foom Ice Mango",
+    "kategori": "Foom",
+    "harga": 100000,
+    "stok": 6,
+    "unggulan": false
+  },
+  {
+    "id": 8,
+    "nama": "Foom Ice Lychee",
+    "kategori": "Foom",
+    "harga": 100000,
+    "stok": 2,
+    "unggulan": false
+  },
+  {
+    "id": 9,
+    "nama": "Foom Ice Apple",
+    "kategori": "Foom",
+    "harga": 100000,
+    "stok": 9,
+    "unggulan": false
+  },
+  {
+    "id": 10,
+    "nama": "Takis Strawberry Guava",
+    "kategori": "Takis",
+    "harga": 80000,
+    "stok": 0,
+    "unggulan": false
+  },
+  {
+    "id": 11,
+    "nama": "Takis Grape Apple",
+    "kategori": "Takis",
+    "harga": 80000,
+    "stok": 15,
+    "unggulan": false
+  },
+  {
+    "id": 12,
+    "nama": "BuaQita Strawberry",
+    "kategori": "BuaQita",
+    "harga": 100000,
+    "stok": 2,
+    "unggulan": false
+  },
+  {
+    "id": 13,
+    "nama": "BuaQita Mango",
+    "kategori": "BuaQita",
+    "harga": 100000,
+    "stok": 8,
+    "unggulan": false
+  }
+]
