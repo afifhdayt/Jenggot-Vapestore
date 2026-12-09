@@ -129,6 +129,15 @@ async function ambilProduk() {
 tombolFilter.forEach((tombol) => {
   tombol.addEventListener("click", () => {
     kategoriAktif = tombol.dataset.filter;
+
+    // Menghapus class aktif dari semua tombol
+    tombolFilter.forEach((item) => {
+      item.classList.remove("is-active");
+    });
+
+    // Memberikan class aktif pada tombol yang diklik
+    tombol.classList.add("is-active");
+
     renderProduk();
   });
 });
